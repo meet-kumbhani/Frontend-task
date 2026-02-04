@@ -1,0 +1,252 @@
+[
+    {
+        "id": "1",
+        "name": "Glam Salon",
+        "category": "Hair Color",
+        "location": "Maryland City, USA",
+        "rating": 4.9,
+        "price": 499,
+        "originalPrice": 799,
+        "image": "https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "2",
+        "name": "Royal Spa",
+        "category": "Hair Spa",
+        "location": "New York, USA",
+        "rating": 4.7,
+        "price": 899,
+        "originalPrice": 1299,
+        "image": "https://images.unsplash.com/photo-1560066984-138dadb4c035?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "3",
+        "name": "Elite Cuts",
+        "category": "Hair Cut",
+        "location": "Los Angeles, USA",
+        "rating": 4.8,
+        "price": 299,
+        "originalPrice": 599,
+        "image": "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "4",
+        "name": "Luxe Beauty",
+        "category": "Facial",
+        "location": "Chicago, USA",
+        "rating": 4.6,
+        "price": 1499,
+        "originalPrice": 1999,
+        "image": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "5",
+        "name": "Modern Male",
+        "category": "Beard Trim",
+        "location": "Houston, USA",
+        "rating": 4.9,
+        "price": 199,
+        "originalPrice": 399,
+        "image": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "6",
+        "name": "Glow Studio",
+        "category": "Makeup",
+        "location": "Miami, USA",
+        "rating": 4.5,
+        "price": 2499,
+        "originalPrice": 3499,
+        "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "7",
+        "name": "Smooth Skin Salon",
+        "category": "Waxing",
+        "location": "Phoenix, USA",
+        "rating": 4.7,
+        "price": 599,
+        "originalPrice": 899,
+        "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "8",
+        "name": "Zen Wellness",
+        "category": "Massage",
+        "location": "Seattle, USA",
+        "rating": 4.8,
+        "price": 1299,
+        "originalPrice": 1799,
+        "image": "https://images.unsplash.com/photo-1544161515-4ab6ce6db874?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "9",
+        "name": "Nail Artistry",
+        "category": "Manicure",
+        "location": "San Diego, USA",
+        "rating": 4.6,
+        "price": 399,
+        "originalPrice": 699,
+        "image": "https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "10",
+        "name": "Urban Edge",
+        "category": "Hair Styling",
+        "location": "Dallas, USA",
+        "rating": 4.7,
+        "price": 699,
+        "originalPrice": 999,
+        "image": "https://images.unsplash.com/photo-1521590832167-7bcbfaa6381f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "11",
+        "name": "Classic Cuts",
+        "category": "Hair Cut",
+        "location": "Boston, USA",
+        "rating": 4.9,
+        "price": 350,
+        "originalPrice": 600,
+        "image": "https://images.unsplash.com/photo-1562322140-8baeececf3df?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "12",
+        "name": "Beauty Hub",
+        "category": "Facial",
+        "location": "Atlanta, USA",
+        "rating": 4.4,
+        "price": 799,
+        "originalPrice": 1199,
+        "image": "https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "13",
+        "name": "Style Lounge",
+        "category": "Hair Styling",
+        "location": "Denver, USA",
+        "rating": 4.6,
+        "price": 549,
+        "originalPrice": 849,
+        "image": "https://images.unsplash.com/photo-1560869713-7d0a29430803?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "14",
+        "name": "Pure Glow",
+        "category": "Skin Treatment",
+        "location": "Nashville, USA",
+        "rating": 4.8,
+        "price": 1899,
+        "originalPrice": 2499,
+        "image": "https://images.unsplash.com/photo-1512290923902-8a9f81dc2069?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "15",
+        "name": "The Grooming Room",
+        "category": "Beard Trim",
+        "location": "Austin, USA",
+        "rating": 4.7,
+        "price": 249,
+        "originalPrice": 449,
+        "image": "https://images.unsplash.com/photo-1593702275677-f916c8c96045?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "16",
+        "name": "Velvet Touch",
+        "category": "Massage",
+        "location": "Charlotte, USA",
+        "rating": 4.9,
+        "price": 1599,
+        "originalPrice": 2199,
+        "image": "https://images.unsplash.com/photo-1519823551278-64ac92734fb1?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "17",
+        "name": "Dazzle Nails",
+        "category": "Pedicure",
+        "location": "Portland, USA",
+        "rating": 4.5,
+        "price": 449,
+        "originalPrice": 749,
+        "image": "https://images.unsplash.com/photo-1519014816548-bf5fe059798b?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "18",
+        "name": "Vibe Salon",
+        "category": "Hair coloring",
+        "location": "Las Vegas, USA",
+        "rating": 4.3,
+        "price": 1999,
+        "originalPrice": 2999,
+        "image": "https://images.unsplash.com/photo-1527799863830-144ba499709d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "19",
+        "name": "Prime Barber",
+        "category": "Hair Cut",
+        "location": "San Francisco, USA",
+        "rating": 4.8,
+        "price": 450,
+        "originalPrice": 800,
+        "image": "https://images.unsplash.com/photo-1512690196236-d5a230e99edf?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "20",
+        "name": "Radiance Spa",
+        "category": "Facial",
+        "location": "Orlando, USA",
+        "rating": 4.7,
+        "price": 999,
+        "originalPrice": 1499,
+        "image": "https://images.unsplash.com/photo-1515377905703-c4788e51af15?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "21",
+        "name": "Gents Hub",
+        "category": "Beard Trim",
+        "location": "Houston, USA",
+        "rating": 4.9,
+        "price": 299,
+        "originalPrice": 499,
+        "image": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "22",
+        "name": "Posh Nails",
+        "category": "Manicure",
+        "location": "Phoenix, USA",
+        "rating": 4.6,
+        "price": 349,
+        "originalPrice": 599,
+        "image": "https://images.unsplash.com/photo-1604654894610-df4906821603?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "23",
+        "name": "Hair Wizard",
+        "category": "Hair Styling",
+        "location": "Detroit, USA",
+        "rating": 4.5,
+        "price": 500,
+        "originalPrice": 900,
+        "image": "https://images.unsplash.com/photo-1595476108010-b4d1f8bc2b12?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "24",
+        "name": "Glow Bar",
+        "category": "Skin Care",
+        "location": "Columbus, USA",
+        "rating": 4.7,
+        "price": 1200,
+        "originalPrice": 1800,
+        "image": "https://images.unsplash.com/photo-1552693673-1bf958298935?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    },
+    {
+        "id": "25",
+        "name": "Silk Touch",
+        "category": "Waxing",
+        "location": "San Jose, USA",
+        "rating": 4.6,
+        "price": 650,
+        "originalPrice": 1000,
+        "image": "https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=60"
+    }
+]
