@@ -62,6 +62,12 @@ const Header = () => {
                             My Bookings <ChevronDown size={16} />
                         </Link>
                     </li>
+
+                    <li className="nav-item text-dark">
+                        <Link className="nav-link d-flex align-items-center gap-1" to="/chat">
+                            AI Chat <ChevronDown size={16} />
+                        </Link>
+                    </li>
                 </ul>
 
                 <div className="d-flex align-items-center gap-2">

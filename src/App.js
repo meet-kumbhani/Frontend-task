@@ -1,4 +1,5 @@
 import React from 'react'
+import { useLocation } from 'react-router-dom';
 import AppRouter from './router/Route'
 import Header from './components/layout/Header'
 import 'bootstrap/dist/css/bootstrap.css';
@@ -10,11 +11,14 @@ import { ToastContainer } from 'react-toastify';
 import 'react-toastify/dist/ReactToastify.css';
 
 const App = () => {
+  const location = useLocation();
+  const isChatRoute = location.pathname === '/chat';
+
   return (
     <div className=''>
-      <Header />
+      {!isChatRoute && <Header />}
       <AppRouter />
-      <Footer />
+      {!isChatRoute && <Footer />}
       <ToastContainer position="top-right" autoClose={3000} />
     </div>
   )
